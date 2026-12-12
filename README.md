@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This pack has moved to [Business OS](https://github.com/Enterprise-DNA-OS/business-os).** The latest version lives at [packs/builders](https://github.com/Enterprise-DNA-OS/business-os/tree/main/packs/builders), next to 14 other industries. Start it with `npx github:Enterprise-DNA-OS/business-os new builders`. This repo is archived.
+
 <h1 align="center">Builders for Claude Code</h1>
 
 <p align="center">
